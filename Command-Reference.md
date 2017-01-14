@@ -31,6 +31,7 @@ Stops following the current navigation path.
 Create a new navigation path to the current target.
 
     /nav waypoint <waypoint>
+    /nav wp <waypoint>
 
 Create a new navigation path to the given waypoint.
 
