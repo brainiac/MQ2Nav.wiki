@@ -1,16 +1,22 @@
 ## /navigate (or /nav for short)
 
-The following commands are available for /nav:
+The following commands are available for /nav. words in <braces> denote parameters. words in [brackets] denote optional parameters.
 
 ### navigational commands
 
     /nav id #
 
-Create a new navigation path to the spawn with the specified id and begin following it.
+Create a new navigation path to the spawn with the specified id.
 
-    /nav X Y Z
+    /nav item [click [once]]
+    /nav door [click [once]]
 
-Create a new navigation path to the given coordinates and begin following it. These coordinates are consistent with the position reported by /loc
+Create a new navigation path to the given item or door target. If `click` is specified, interact the object upon arrival. If `once` is specified, the object will be interacted with only once. Otherwise it will be spammed.
+
+
+    /nav <X> <Y> <Z>
+
+Create a new navigation path to the given coordinates. These coordinates are consistent with the position reported by /loc
 
     /nav pause
 
@@ -22,14 +28,17 @@ Stops following the current navigation path.
 
     /nav target
 
-Create a new navigation path to the current target and begin following it.
+Create a new navigation path to the current target.
+
+    /nav waypoint <waypoint>
+
+Create a new navigation path to the given waypoint.
 
 ### navmesh commands
 
     /nav reload
 
 Reloads the current navmesh. In most cases the navmesh will automatically reload when changes are detected, but this will force the mesh to reload for the current zone.
-
 
 
 ### utility commands
