@@ -8,15 +8,15 @@ The following commands are available for /nav. words in <braces> denote paramete
 
 Create a new navigation path to the spawn with the specified id.
 
-    /nav door <item_name> [click [once]]
-    /nav door id <#> [click [once]]
-    /nav door [click [once]]
+    /nav door <item_name> [click]
+    /nav door id <#> [click]
+    /nav door [click]
 
-Create a new navigation path to the given door target. If `click` is specified, interact the object upon arrival. If `once` is specified, the object will be interacted with only once. Otherwise it will be spammed.
+Create a new navigation path to the given door target. If `click` is specified, interact the object upon arrival.
 
 `item_name` and `id` are optional arguments, the behavior of `/nav door` follows that of `/doortarget`. If no name or id is provided, then the current doortarget will be used.
 
-    /nav item [click [once]]
+    /nav item [click]
 
 This command will navigate to the targetted ground item, if any. It otherwise behaves the same as `/nav door`
 
