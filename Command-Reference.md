@@ -16,11 +16,9 @@ Create a new navigation path to the given door target. If `click` is specified, 
 
 `item_name` and `id` are optional arguments, the behavior of `/nav door` follows that of `/doortarget`. If no name or id is provided, then the current doortarget will be used.
 
-    /nav item <item_name> [click [once]]
-    /nav item id <#> [click [once]]
     /nav item [click [once]]
 
-This command will navigate to ground items. It otherwise behaves the same as `/nav door`
+This command will navigate to the targetted ground item, if any. It otherwise behaves the same as `/nav door`
 
 
     /nav <X> <Y> <Z>
