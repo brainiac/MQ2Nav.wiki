@@ -25,6 +25,11 @@ This command will navigate to the targetted ground item, if any. It otherwise be
 
 Create a new navigation path to the given coordinates. These coordinates are consistent with the position reported by /loc
 
+
+    /nav spawn <spawn search text>
+
+Invoke spawn search logic to find and navigate to a spawn. For more info on the syntax, see the [MacroQuest2 Wiki](http://macroquest2.com/wiki/index.php/Spawn_Search)
+
     /nav pause
 
 Toggles pause state on the current navigation path.
