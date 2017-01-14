@@ -4,14 +4,25 @@ The following commands are available for /nav:
 
 ### navigational commands
 
+    /nav id #
+
+Create a new navigation path to the spawn with the specified id and begin following it.
+
+    /nav X Y Z
+
+Create a new navigation path to the given coordinates and begin following it. These coordinates are consistent with the position reported by /loc
+
     /nav pause
 
-toggles pause state on the current navigation path.
+Toggles pause state on the current navigation path.
 
     /nav stop
 
-stops following the current navigation path.
+Stops following the current navigation path.
 
+    /nav target
+
+Create a new navigation path to the current target and begin following it.
 
 ### navmesh commands
 
