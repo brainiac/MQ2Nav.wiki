@@ -8,7 +8,7 @@ Pages
 * [Command Reference](Command Reference)
 * [Macro Data Reference](Macro Data Reference)
 
-Features
---------
+Screenshots
+-----------
 
-* See the [Features](Features) page for more info
+* Check out some [Screenshots](Screenshots).
