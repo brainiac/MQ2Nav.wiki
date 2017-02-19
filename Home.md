@@ -8,8 +8,7 @@ Pages
 * [Command Reference](Command Reference)
 * [Macro Data Reference](Macro Data Reference)
 
-Screenshots
------------
+Features
+--------
 
-![screenshot of some MQ2Nav features](https://github.com/brainiac/MQ2Nav/raw/master/images/mq2nav1.png?raw=true)
--![screenshot of navmesh in MeshGenerator.exe](https://github.com/brainiac/MQ2Nav/raw/master/images/meshgen1.png?raw=true)
+* See the [Features](Features) page for more info
