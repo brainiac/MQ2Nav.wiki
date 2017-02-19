@@ -21,10 +21,14 @@ Create a new navigation path to the given door target. If `click` is specified, 
 This command will navigate to the targetted ground item, if any. It otherwise behaves the same as `/nav door`
 
 
-    /nav <X> <Y> <Z>
+    /nav loc <Y> <X> <Z>
+    /nav locyxz <Y> <X> <Z>
 
-Create a new navigation path to the given coordinates. These coordinates are consistent with the position reported by /loc
+Create a new navigation path to the given yxz coordinates. These coordinates are consistent with the position reported by /loc and ${Me.Loc}
 
+    /nav locxyz <X> <Y> <Z>
+
+Create a new navigation path to the given xyz coordinates. These coordinates are consistent with the position reported by ${Me.EQLoc} and ${Me.X} ${Me.Y} ${Me.Z}
 
     /nav spawn <spawn search text>
 
