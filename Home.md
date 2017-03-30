@@ -5,8 +5,8 @@ MQ2Nav is a pathfinding plugin for MacroQuest2. It is made up of two components:
 
 Pages
 -----
-* [Command Reference](Command Reference)
-* [Macro Data Reference](Macro Data Reference)
+* [Command Reference](Command%20Reference)
+* [Macro Data Reference](Macro%20Data%20Reference)
 
 Screenshots
 -----------
