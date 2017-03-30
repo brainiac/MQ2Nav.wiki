@@ -34,6 +34,12 @@ Create a new navigation path to the given xyz coordinates. These coordinates are
 
 Invoke spawn search logic to find and navigate to a spawn. For more info on the syntax, see the [MacroQuest2 Wiki](http://macroquest2.com/wiki/index.php/Spawn_Search)
 
+Example:
+
+> `/nav spawn pc foo`
+>
+> navigates to player character named 'foo'
+
     /nav pause
 
 Toggles pause state on the current navigation path.
