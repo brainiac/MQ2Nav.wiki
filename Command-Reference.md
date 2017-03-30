@@ -1,6 +1,6 @@
 ## /navigate (or /nav for short)
 
-The following commands are available for /nav. words in `<braces>` denote parameters. words in `[brackets]` denote optional parameters.
+The following commands are available for /nav. words in `<braces>` denote placeholders for parameters. words in `[brackets]` denote optional parameters.
 
 ### navigational commands
 
